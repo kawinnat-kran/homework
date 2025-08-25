@@ -1,0 +1,125 @@
+<html>
+  <head>
+    <title>Home</title>
+    <style>
+      .profile {
+        border-radius: 50%;
+        box-shadow: black 2px 2px 16px;
+      }
+      body {
+        background-color: #2b2b2b;
+        color: white;
+        font-family: source code pro;
+        margin-left: 30px;
+      }
+      pre {
+        font-family: "source code pro";
+      }
+
+      h1,
+      h2,
+      h3 {
+        text-shadow: black 2px 2px 8px;
+      }
+      #headerbar,
+      #footer {
+        background-color: #cccccc;
+        padding: 10px;
+        width: 98.5%;
+        height: 20px;
+        display: inline-block;
+        border-radius: 8px;
+        font-weight: bold;
+      }
+      #footer {
+        text-align: right;
+      }
+      a {
+        color: blue;
+        text-decoration: none;
+      }
+      a:hover {
+        color: red;
+      }
+      .icon {
+        display: flex;
+        flex-direction: column;
+        gap: 10px; /* ระยะห่างระหว่างแต่ละแถว */
+      }
+
+      .icon-item {
+        display: flex;
+        align-items: center; /* จัดให้ไอคอนกับข้อความอยู่กึ่งกลางแนวตั้ง */
+        gap: 15px; /* ระยะห่างระหว่างรูปกับข้อความ */
+      }
+
+      .icon-item img {
+        width: 30px;
+        height: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <p id="headerbar">
+      <a href="./index.html">Home |</a>
+      <a href="./education.html">Education |</a>
+      <a href="work.html">Work Experience |</a>
+      <a href="./contact.html">Contact Me |</a>
+    </p>
+    <hr />
+    <h1>Kawinnat Piyawatcharanon</h1>
+    <h2>Full-Stack Developer</h2>
+    <img
+      src="./pics/profile.jpg"
+      alt="Kawinnat"
+      width="200"
+      height="200"
+      class="profile"
+    />
+    <pre>
+Energetic web developer with certificated from Codecamp Thailand(#21). Codecamp is one of the best developer's bootcamp in Thailand. 
+end(React), back-end(Node & Express) and Database(MySQL).</pre
+    >
+    <hr />
+    <h2>Personal Info</h2>
+    <div class="icon">
+      <div class="icon-item">
+        <img src="./pics/pin.png" alt="pin" />
+        <span><strong>Location :</strong> <small>BKK Thailand</small></span>
+      </div>
+      <div class="icon-item">
+        <img src="./pics/telephone.png" alt="phone" />
+        <span><strong>Phone :</strong> <small>+66 99 986 1572</small></span>
+      </div>
+      <div class="icon-item">
+        <img src="./pics/email.png" alt="email" />
+        <span
+          ><strong>E-mail :</strong>
+          <small>Kawinnat_Kran@hotmail.com</small></span
+        >
+      </div>
+      <div class="icon-item">
+        <img src="./pics/line'.png" alt="line" />
+        <span><strong>Line id :</strong> <small>KKK2523M</small></span>
+      </div>
+    </div>
+
+    <h3>Skills</h3>
+    <ul>
+      <small>
+        <li>UX/UI Design (Figma)</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Javascript</li>
+        <li>Git</li>
+        <li>React.js</li>
+        <li>Node.js</li>
+        <li>MySQL</li>
+      </small>
+    </ul>
+    <hr />
+    <p id="footer">
+      <a href="https://www.google.com/?hl=th">Go To Google</a>
+    </p>
+  </body>
+</html>

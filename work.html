@@ -1,0 +1,72 @@
+<html>
+  <head>
+    <title>Work Experience</title>
+    <link rel="stylesheet" href="index.html">
+    <style>
+      .image-frame {
+        border: 4px solid #333; /* กรอบ */
+        border-radius: 12px; /* มุมโค้ง */
+        padding: 10px; /* เว้นขอบใน */
+        display: grid; /* จัดเป็นตาราง */
+        grid-template-columns: repeat(2,1fr); /* 2 คอลัมน์ (รูป 4 ใบพอดี 2x2) */
+        gap: 10px; /* เว้นระยะระหว่างรูป */
+        max-width: 450px; /* ขนาดกรอบ */
+        background: #fff; /* สีพื้นหลัง */
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* ใส่เงา */
+        margin-bottom: 30px;
+      }
+      .image-frame img {
+        width: 100%;
+        border-radius: 8px; /* มุมโค้งเล็กน้อย */
+      }
+      table {
+        width: 98.5%;
+        border-collapse: collapse;
+        border: black solid 1px;
+        box-shadow: black 2px 2px 8px;
+        background-color: white;
+        color: black;
+        border-radius: 8px;
+      }
+        tr,td,th {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+            th {text-align: center;}
+        }
+    </style>
+  </head>
+  <body>
+    <p id="headerbar">
+      <a href="./index.html">Home |</a>
+      <a href="./education.html">Education |</a>
+      <a href="work.html">Work Experience |</a>
+      <a href="./contact.html">Contact Me |</a>
+    </p>
+    <hr />
+    <h1>Work Experience</h1>
+    <div class="image-frame">
+      <img src="./pics/Tower.jpg" alt="img1" />
+      <img src="./pics/books.jpg" alt="img2" />
+      <img src="./pics/meeting.jpg" alt="img3" />
+      <img src="./pics/Developer.jpg" alt="img4"/>
+    </div>
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Job Title</th>
+            <th>Company</th>
+        </tr>
+        <tr>
+            <td>2024</td>
+            <td>Life Insurance Agent</td>
+            <td>AIA</td>
+        </tr>
+        <tr>
+            <td>2023</td>
+            <td>Administrative Officer</td>
+            <td>CHER ADVISORY</td>
+        </tr>
+    </table>
+  </body>
+</html>
